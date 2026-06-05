@@ -1,0 +1,28 @@
+{
+  "name": "uk-land-registry-price-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for UK HM Land Registry sold house prices (Price Paid Data) — uncapped, by postcode/town/county/year. Tool for AI agents.",
+  "type": "module",
+  "bin": { "uk-land-registry-price-mcp": "dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "model-context-protocol", "property", "real-estate", "sold-prices", "land-registry", "apify", "scraper", "ai"],
+  "author": "Vladimir Ignatev",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vladignatyev/uk-land-registry-price-mcp.git" },
+  "homepage": "https://github.com/vladignatyev/uk-land-registry-price-mcp#readme",
+  "bugs": { "url": "https://github.com/vladignatyev/uk-land-registry-price-mcp/issues" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  }
+}
